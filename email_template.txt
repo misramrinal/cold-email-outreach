@@ -1,0 +1,14 @@
+Subject: Backend / GenAI Software Engineer — Open to Opportunities at {company}
+
+Hi {name},
+
+I hope you're doing well. My name is Mrinal Misra, and I'm a Backend and GenAI Software Engineer with experience building RAG pipelines, agentic AI systems, and scalable backend services for enterprise SaaS platforms.
+
+I noticed {company} and wanted to reach out directly to express my interest in {role} openings on your team. I've attached my resume for your review — I'd welcome the chance to discuss how my background in Python, FastAPI, LangChain, and backend systems could be a fit.
+
+Thank you for your time, and I look forward to hearing from you.
+
+Best regards,
+Mrinal Misra
++91 8917668527
+misramrinal1911@gmail.com
